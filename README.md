@@ -1,13 +1,17 @@
 <details name="profile-language">
 <summary><kbd>&nbsp; 한국어 &nbsp;</kbd></summary>
 
-# 안녕하세요, bykwt입니다 👋
+미니 PC 6대로 쿠버네티스 클러스터를 꾸려 직접 만든 웹 서비스를 운영합니다. 기획부터 개발, 배포, 장애 대응까지 맡고 있습니다.
 
-미니 PC 6대로 쿠버네티스 클러스터를 꾸렸습니다. 그 위에서 직접 만든 웹 서비스를 운영하며 기획부터 개발, 배포, 장애 대응까지 맡고 있습니다.
+## Keep Coding
 
-## 만들고 있는 프로젝트
+**요즘 Mac에서 코딩할 때 디스크 공간이 부족하다는 경고가 자주 뜨나요?**
 
-**Keep Coding**은 Mac에서 Claude Code와 Codex를 쓸 때 여러 대화가 같은 MCP 서버를 공유할 수 있게 해 줍니다. 중복 실행되는 서버를 찾아 공유가 가능한 것만 하나로 묶습니다.
+저는 디스크가 왜 꽉 찼는지 살펴보다가 메모리 문제를 발견했습니다. Claude Code와 Codex에서 새 세션을 열 때마다 같은 로컬 MCP 서버가 따로 실행되고 있었습니다.
+
+이렇게 실행된 서버들이 메모리를 채우자 macOS는 디스크 일부를 스왑 공간으로 쓰기 시작했습니다. 남은 디스크 공간까지 바닥나자 앱들이 하나둘 ‘응답 없음’ 상태가 됐습니다. 코딩을 계속하려면 결국 Mac을 재부팅해야 했습니다.
+
+그래서 **Keep Coding**을 만들고 있습니다. 공유 가능한 MCP 서버는 한 번만 실행하고, 여러 세션이 함께 쓰도록 합니다.
 
 ## 운영 중인 서비스
 
@@ -27,13 +31,17 @@
 <details name="profile-language" open>
 <summary><kbd>&nbsp; English &nbsp;</kbd></summary>
 
-# Hi, I'm bykwt 👋
+I run my web apps on a Kubernetes cluster I built with six mini PCs. I design, build, and deploy the apps, and I get them back online when they break.
 
-I turned six mini PCs into a Kubernetes cluster. It’s where I run the web apps I build, from the first prototype through production.
+## Keep Coding
 
-## Building now
+**Has your Mac been running low on disk space lately, even when you’re just writing code?**
 
-**Keep Coding** lets Claude Code and Codex sessions on a Mac share compatible MCP servers. Opening ten chats no longer has to mean running ten copies of the same server.
+I looked into what was filling up my disk and found a memory problem. Every time I opened a new Claude Code or Codex session, it started its own copy of the same local MCP servers.
+
+As those copies filled up RAM, macOS needed more disk space for swap. When that space ran out too, my apps started showing “Not Responding” one by one. To keep coding, I had to restart my Mac.
+
+That’s why I’m building **Keep Coding**. It lets multiple sessions share a single copy of each compatible MCP server.
 
 ## Projects I run
 

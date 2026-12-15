@@ -13,15 +13,6 @@
 
 그래서 **Keep Coding**을 만들고 있습니다. 공유 가능한 MCP 서버는 한 번만 실행하고, 여러 세션이 함께 쓰도록 합니다.
 
-## 운영 중인 서비스
-
-| 서비스 | 하는 일 |
-| --- | --- |
-| [Corpbreak](https://corpbreak.com) | 환율 계산, 연봉 실수령액 계산, 임대주택 찾기 등 생활 도구 모음 |
-| [나일담](https://naildam.com) | 매일 뽑는 타로 한 장, 사주와 꿈 해몽 |
-| [유벤트](https://yuvent.co.kr) | 여러 유튜브 채널의 구독자 이벤트와 경품 모음 |
-| [videojob](https://videojob.co.kr) | 유튜브 크리에이터와 편집자, 제작진을 연결하는 구인구직 서비스 |
-
 ## 클러스터 운영
 
 실제 사용량에 맞춰 클러스터의 CPU 요청량을 약 20% 줄였습니다. 장애를 복구한 뒤에는 원인과 복구 절차, 다음에 가장 먼저 확인할 항목을 기록합니다.
@@ -42,15 +33,6 @@ I looked into what was filling up my disk and found a memory problem. Every time
 As those copies filled up RAM, macOS needed more disk space for swap. When that space ran out too, my apps started showing “Not Responding” one by one. To keep coding, I had to restart my Mac.
 
 That’s why I’m building **Keep Coding**. It lets multiple sessions share a single copy of each compatible MCP server.
-
-## Projects I run
-
-| Project | What it does |
-| --- | --- |
-| [Corpbreak](https://corpbreak.com) | Tools for checking exchange rates, take-home pay and housing options in Korea |
-| [Naildam](https://naildam.com) | Daily tarot, Korean fortune telling and dream interpretation |
-| [Yuvent](https://yuvent.co.kr) | YouTube giveaways from multiple channels in one place |
-| [videojob](https://videojob.co.kr) | A job board for YouTube creators, editors and production crews |
 
 ## Running the cluster
 

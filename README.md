@@ -17,6 +17,31 @@
 
 실제 사용량에 맞춰 클러스터의 CPU 요청량을 약 20% 줄였습니다. 장애를 복구한 뒤에는 원인과 복구 절차, 다음에 가장 먼저 확인할 항목을 기록합니다.
 
+```mermaid
+flowchart TB
+  accTitle: 쿠버네티스 클러스터 (미니 PC 6대)
+  accDescr: 사용자 요청은 웹 게이트웨이를 거쳐 서비스로 전달됩니다. GitHub의 코드는 CI/CD를 통해 배포됩니다. 서비스는 MySQL, Redis, Kafka를 사용하며 지표와 로그를 보냅니다.
+  users(["사용자"]) --> web["웹 게이트웨이"]
+  source(["GitHub"]) --> delivery["CI/CD"]
+
+  subgraph cluster["쿠버네티스 클러스터 (미니 PC 6대)"]
+    apps["Spring Boot / Next.js"]
+    apps --> db[(MySQL)]
+    apps --> cache[(Redis)]
+    apps --> events[[Kafka]]
+    apps -.-> metrics["모니터링"]
+  end
+
+  web --> apps
+  delivery --> apps
+  classDef app fill:#1d4ed8,stroke:#1e40af,color:#fff
+  classDef data fill:#ecfdf5,stroke:#139477,color:#065f46
+  classDef monitor fill:#f5f3ff,stroke:#9271d8,color:#5b21b6
+  class apps app
+  class db,cache,events data
+  class metrics monitor
+```
+
 </details>
 
 <details name="profile-language" open>
@@ -37,6 +62,31 @@ That’s why I’m building **Keep Coding**. It lets multiple sessions share a s
 ## Running the cluster
 
 Matching CPU requests to actual usage brought the total down by about 20%. After an outage, I document the cause, the recovery steps and what to check first next time.
+
+```mermaid
+flowchart TB
+  accTitle: Kubernetes cluster (6 mini PCs)
+  accDescr: Requests reach the apps through a web gateway. CI/CD deploys code from GitHub. The apps use MySQL, Redis and Kafka and send metrics and logs for monitoring.
+  users(["Users"]) --> web["Web gateway"]
+  source(["GitHub"]) --> delivery["CI/CD"]
+
+  subgraph cluster["Kubernetes cluster (6 mini PCs)"]
+    apps["Spring Boot / Next.js"]
+    apps --> db[(MySQL)]
+    apps --> cache[(Redis)]
+    apps --> events[[Kafka]]
+    apps -.-> metrics["Monitoring"]
+  end
+
+  web --> apps
+  delivery --> apps
+  classDef app fill:#1d4ed8,stroke:#1e40af,color:#fff
+  classDef data fill:#ecfdf5,stroke:#139477,color:#065f46
+  classDef monitor fill:#f5f3ff,stroke:#9271d8,color:#5b21b6
+  class apps app
+  class db,cache,events data
+  class metrics monitor
+```
 
 </details>
 

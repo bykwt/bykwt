@@ -17,6 +17,10 @@
 
 실제 사용량에 맞춰 클러스터의 CPU 요청량을 약 20% 줄였습니다. 장애를 복구한 뒤에는 원인과 복구 절차, 다음에 가장 먼저 확인할 항목을 기록합니다.
 
+<p align="center">
+  <img src="assets/cluster-ko.svg" width="620" alt="사용자 요청은 웹 게이트웨이로, GitHub 코드는 CI/CD로 서비스에 전달됩니다. 미니 PC 6대로 운영하는 쿠버네티스 클러스터에서 Spring Boot와 Next.js 서비스는 MySQL, Redis, Kafka를 사용하고 지표와 로그를 보냅니다.">
+</p>
+
 </details>
 
 <details name="profile-language" open>
@@ -37,6 +41,10 @@ That’s why I’m building **Keep Coding**. It lets multiple sessions share a s
 ## Running the cluster
 
 Matching CPU requests to actual usage brought the total down by about 20%. After an outage, I document the cause, the recovery steps and what to check first next time.
+
+<p align="center">
+  <img src="assets/cluster-en.svg" width="620" alt="Web requests reach the apps through a gateway, and CI/CD deploys code from GitHub. The Spring Boot and Next.js apps in a Kubernetes cluster on six mini PCs use MySQL, Redis and Kafka and send metrics and logs for monitoring.">
+</p>
 
 </details>
 

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 392" width="560" height="392" role="img" aria-labelledby="title desc" lang="en">
+  <title id="title">Kubernetes cluster on six mini PCs</title>
+  <desc id="desc">Requests reach the apps through a web gateway. CI/CD deploys code from GitHub. The apps use MySQL, Redis and Kafka and send metrics and logs for monitoring.</desc>
+  <style>
+    svg { --ink:#1e314b; --node:#fff; --line:#627994; --border:#bacad9; --panel:#f2f7ff; --blue:#234fa8; --accent:#2463d4; --data:#087568; --monitor:#7442b6 }
+    @media (prefers-color-scheme:dark) {
+      svg { --ink:#e6edf3; --node:#161e2b; --line:#94abc7; --border:#45556b; --panel:#101c30; --blue:#9fc7ff; --accent:#2b62c7; --data:#52d4bd; --monitor:#c5a2ff }
+    }
+    text { font:600 19px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; fill:var(--ink); text-anchor:middle }
+    .node { fill:var(--node); stroke:var(--border); stroke-width:1.4 }
+    .flow, .icon { fill:none; stroke-linejoin:round; stroke-linecap:round; stroke-width:2 }
+    .flow { stroke:var(--line); marker-end:url(#arrow) }
+    .icon { stroke:var(--blue) }
+    .caption { font-size:18px; fill:var(--blue) }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="var(--line)"/>
+    </marker>
+  </defs>
+
+  <rect class="node" x="64" y="3" width="164" height="42" rx="21"/>
+  <rect class="node" x="332" y="3" width="164" height="42" rx="21"/>
+  <g class="icon">
+    <circle cx="104" cy="19" r="4"/>
+    <path d="M96 33v-2q0-5 8-5t8 5v2M112 16q6 3 0 7M116 27q4 2 3 6"/>
+    <circle cx="367" cy="17" r="3"/><circle cx="367" cy="32" r="3"/><circle cx="382" cy="17" r="3"/>
+    <path d="M367 20v9M382 20q0 6-7 6t-8 4"/>
+  </g>
+  <text x="162" y="31">Users</text>
+  <text x="430" y="31">GitHub</text>
+  <path class="flow" d="M146 46v22"/>
+  <path class="flow" d="M414 46v22"/>
+
+  <rect class="node" x="36" y="72" width="220" height="48" rx="10"/>
+  <rect class="node" x="304" y="72" width="220" height="48" rx="10"/>
+  <g class="icon">
+    <circle cx="71" cy="96" r="10"/><ellipse cx="71" cy="96" rx="4" ry="10"/>
+    <path d="M61 96h20M362 96v-1q0-5 5-5h14l-4-4M381 90l-4 4M384 96v1q0 5-5 5h-14l4 4M365 102l4-4"/>
+  </g>
+  <text x="163" y="103">Web gateway</text>
+  <text x="431" y="103">CI/CD</text>
+
+  <rect x="2" y="160" width="556" height="230" rx="16" fill="var(--panel)" stroke="var(--border)" stroke-width="1.5"/>
+  <text class="caption" x="19" y="191" style="text-anchor:start">Kubernetes cluster</text>
+  <text class="caption" x="540" y="191" style="text-anchor:end">6 mini PCs</text>
+  <g fill="var(--blue)" transform="translate(414 177)">
+    <rect width="6" height="6" rx="1.5"/><rect x="9" width="6" height="6" rx="1.5"/><rect x="18" width="6" height="6" rx="1.5"/>
+    <rect y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/><rect x="18" y="9" width="6" height="6" rx="1.5"/>
+  </g>
+  <path class="flow" d="M146 121v11q0 12 12 12h96q12 0 12 12v48"/>
+  <path class="flow" d="M414 121v11q0 12-12 12h-96q-12 0-12 12v48"/>
+  <rect x="129" y="208" width="302" height="52" rx="11" fill="var(--accent)"/>
+  <path class="icon" style="stroke:#fff" d="M168 228l-6 6 6 6M182 228l6 6-6 6M178 225l-6 18"/>
+  <text x="298" y="241" style="fill:white;font-size:20px">Spring Boot / Next.js</text>
+
+  <path class="flow" d="M182 261v8q0 11-11 11H85q-11 0-11 11v11"/>
+  <path class="flow" d="M246 261v8q0 11-11 11h-22q-11 0-11 11v11"/>
+  <path class="flow" d="M298 261v8q0 11 11 11h10q11 0 11 11v11"/>
+  <path class="flow" stroke-dasharray="4 5" d="M378 261v8q0 11 11 11h72q11 0 11 11v11"/>
+  <g class="node">
+    <rect x="16" y="306" width="116" height="68" rx="10"/>
+    <rect x="144" y="306" width="116" height="68" rx="10"/>
+    <rect x="272" y="306" width="116" height="68" rx="10"/>
+    <rect x="400" y="306" width="144" height="68" rx="10"/>
+  </g>
+  <g class="icon" style="stroke:var(--data)">
+    <ellipse cx="74" cy="320" rx="10" ry="4"/>
+    <path d="M64 320v14a10 4 0 0 0 20 0v-14M64 327a10 4 0 0 0 20 0"/>
+    <path d="M190 322l12-6 12 6-12 6ZM190 327l12 6 12-6M190 332l12 6 12-6"/>
+    <circle cx="323" cy="327" r="4"/><circle cx="338" cy="319" r="3"/><circle cx="338" cy="335" r="3"/>
+    <path d="M327 325l8-5M327 329l8 5"/>
+    <path style="stroke:var(--monitor)" d="M458 328h6l4-10 7 19 4-9h7"/>
+  </g>
+  <text x="74" y="362">MySQL</text>
+  <text x="202" y="362">Redis</text>
+  <text x="330" y="362">Kafka</text>
+  <text x="472" y="362">Monitoring</text>
+</svg>
